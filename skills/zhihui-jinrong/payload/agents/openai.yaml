@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "智慧金融"
+display_name_en: "Smart Finance Bid Assistant"
+short_description: "发现银行、保险、证券等金融机构的系统与建设采购"
+description: "检索金融机构核心系统、信贷风控、支付清算、数据平台、信创迁移、网络安全与运维服务采购线索。默认全国近30天查看接口第1页、每页10条；先做快速列表，按需深度核验；分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $zhihui-jinrong 检索金融机构招标中标采购，默认全国近30天查看接口第1页、每页10条，区分金融机构自身建设与外包服务。"
+examples_zh:
+  - "查全国近30天银行、保险、证券的招标和中标采购，先看第1页。"
+  - "找金融机构核心系统、风控系统和信创迁移建设项目，区分金融机构自身建设与外包服务。"
+  - "分析近6个月金融行业的招标采购地区与类型分布，说明样本范围及限制。"
+examples_en:
+  - "Find nationwide bank, insurance, and securities tender and award procurements from the past 30 days, starting with page one."
+  - "Search for financial institutions' core-system, risk-control, and Xinchuang migration projects, separating in-house builds from outsourced services."
+  - "Analyze six months of financial-industry tender procurement by region and type, disclosing sample limits."
+interface:
+  display_name: "智慧金融"
+  short_description: "发现银行、保险、证券等金融机构的系统与建设采购"
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: "使用 $zhihui-jinrong 检索金融机构采购线索。"
